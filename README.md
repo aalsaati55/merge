@@ -87,7 +87,7 @@ Each prints one line:
 ### Step 2 — Invoke the binder
 
 ```bash
-./merge bin1 bin2 -o bin3
+python3 merge.py bin1 bin2 -o bin3
 ```
 
 Internally, `merge.py` performs these operations:
@@ -246,8 +246,8 @@ python3 merge.py
 
 ```bash
 python3 merge.py bin1 bin2 -o bin3
-#   Analysing [bin1]: format=Script (#!/usr/bin/env python3)  size=44 bytes
-#   Analysing [bin2]: format=Script (#!/usr/bin/env python3)  size=44 bytes
+# Analysing [bin1]: format=Script (#!/usr/bin/env python3)  size=44 bytes
+# Analysing [bin2]: format=Script (#!/usr/bin/env python3)  size=44 bytes
 # bin1 and bin2 merged into bin3 successfully!
 ```
 
