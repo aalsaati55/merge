@@ -74,7 +74,7 @@ insight into the binaries being processed.
 directly as executables.
 
 ```bash
-make setup    # runs chmod +x on bin1, bin2, and merge.py
+chmod +x bin1 bin2 merge.py
 ```
 
 Each prints one line:
@@ -87,7 +87,7 @@ Each prints one line:
 ### Step 2 — Invoke the binder
 
 ```bash
-python3 merge.py bin1 bin2 -o bin3
+./merge bin1 bin2 -o bin3
 ```
 
 Internally, `merge.py` performs these operations:
@@ -217,13 +217,10 @@ running them as child processes.
 
 - Linux (any modern distribution)
 - Python 3.10+ (`python3 --version`)
-- `make` — only needed for the demo targets (optional)
 
 ### Set up executable permissions
 
 ```bash
-make setup
-# or manually:
 chmod +x bin1 bin2 merge.py
 ```
 
@@ -262,24 +259,11 @@ python3 merge.py bin1 bin2 -o bin3
 # Message from bin2
 ```
 
-### Full demo in one command
-
-```bash
-make demo
-```
-
-### Clean up generated files
-
-```bash
-make clean
-```
-
 ### Project structure
 
 ```
 merge/
 ├── merge.py          # The binder tool (main deliverable)
-├── Makefile          # Setup + demo targets
 ├── README.md         # This file
 ├── bin1              # Test executable 1 (Python script)
 └── bin2              # Test executable 2 (Python script)
